@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-03T11:14:52Z",
+ "apps": [
+  {
+   "key": "fgms",
+   "name": "FGMS Registrar",
+   "version": "1.4.0",
+   "program_version": "1.4.0",
+   "tag": "v1.4.0",
+   "file": "FGMS-Registrar-Setup-1.4.0.zip",
+   "size": 30668856,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.4.0/FGMS-Registrar-Setup-1.4.0.zip",
+   "date": "2026-12-03",
+   "whats_new": "Help in the menu: Check for updates, and Update now installs the new version by itself (the app saves to Google Drive, closes, installs and opens again).\nA little after the app opens, it looks for a new version; a bar at the top of the pages offers Update now or Later.\nThe User Guide: a PDF with pictures of every page and the steps. Help › Open the User Guide. It is also on the download page."
+  }
+ ],
+ "guides": {
+  "fgms": {
+   "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
+   "made": "2026-12-03T11:12:59Z",
+   "sha256": "cb7c04636f17cad736e0494227eb4af8c0ba5e83af27eee4f90aa24a68bb3a99",
+   "size": 3236864,
+   "version": "1.4.0"
+  }
+ }
+}

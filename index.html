@@ -25,6 +25,10 @@
   h2 { color:var(--brand); font-size:1.15rem; margin:0 0 10px; }
   ol, ul { margin:0; padding-left:22px; }
   li { margin:6px 0; }
+  .btn.small { font-size:1rem; padding:10px 20px; margin:0 0 6px; }
+  .new { text-align:left; max-width:520px; margin:14px auto 0; font-size:.95rem; }
+  .new ul { margin-top:4px; }
+  .new li { margin:3px 0; }
   .note { background:var(--soft); border-left:4px solid var(--gold); padding:12px 14px; border-radius:6px; margin-top:14px; font-size:.95rem; }
   a { color:var(--brand); }
   footer { text-align:center; color:var(--muted); font-size:.85rem; padding:0 16px 30px; }
@@ -41,6 +45,15 @@
   <section class="card download">
     <a class="btn" id="dl" href="https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/latest/download/FGMS-Registrar-Setup.zip">⬇ Download for Windows</a>
     <p class="ver" id="ver">Always the latest version</p>
+    <div class="new" id="new" hidden><b>What is new</b><ul id="new-list"></ul></div>
+  </section>
+
+  <section class="card" id="guide" hidden>
+    <h2>User Guide</h2>
+    <p style="margin:0 0 10px">Every page of the app with a picture and the steps: students, classes, the cashier, reports, grades,
+      the online portal and settings. The names and amounts in the pictures are made up.</p>
+    <a class="btn small" href="FGMS-Registrar-User-Guide.pdf" target="_blank" rel="noopener">📘 Open the User Guide (PDF)</a>
+    <p class="ver" id="guide-ver"></p>
   </section>
 
   <section class="card">
@@ -52,7 +65,7 @@
       <li>Follow the steps. FGMS Registrar is added to the Start menu (and the Desktop if you tick the box). No administrator password is needed.</li>
       <li>The first time it opens, choose the school’s folder in Google Drive, and allow network access on private networks so the director’s computer can connect.</li>
     </ol>
-    <div class="note"><b>Updating?</b> Download and run the new setup the same way. The records are kept: they stay on the computer and in the Google Drive folder, never in the program folder.</div>
+    <div class="note"><b>Updating?</b> In the app, open <b>Help</b> and click <b>Update now</b> (version 1.4.0 and newer), or download and run the new setup the same way. The records are kept: they stay on the computer and in the Google Drive folder, never in the program folder.</div>
   </section>
 
   <section class="card">
@@ -77,6 +90,28 @@
       const asset = (rel.assets || []).find(a => a.name === "FGMS-Registrar-Setup.zip");
       const mb = asset ? " · " + (asset.size / 1048576).toFixed(0) + " MB" : "";
       document.getElementById("ver").innerHTML = "Latest version <b>" + ver + "</b>" + (when ? " · released " + when : "") + mb;
+    })
+    .catch(() => {});
+
+  // latest.json (written by GitHub with each new version; the app's Help page reads it too): what is new, and the
+  // User Guide when there is one.
+  fetch("latest.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(data => {
+      const app = (data.apps || []).find(a => a.key === "fgms");
+      const lines = app && app.whats_new ? app.whats_new.split("\n").filter(Boolean) : [];
+      if (lines.length) {
+        const list = document.getElementById("new-list");
+        lines.forEach(t => { const li = document.createElement("li"); li.textContent = t; list.appendChild(li); });
+        document.getElementById("new").hidden = false;
+      }
+      const g = (data.guides || {}).fgms;
+      if (g) {
+        const made = g.made ? new Date(g.made).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" }) : "";
+        document.getElementById("guide-ver").textContent = "For version " + (g.version || "") + (made ? " · made " + made : "")
+          + (g.size ? " · " + (g.size / 1048576).toFixed(1) + " MB" : "");
+        document.getElementById("guide").hidden = false;
+      }
     })
     .catch(() => {});
 </script>
