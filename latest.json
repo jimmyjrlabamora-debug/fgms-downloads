@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-03T16:22:12Z",
+ "updated": "2026-12-03T16:58:40Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.5.0",
-   "program_version": "1.5.0",
-   "tag": "v1.5.0",
-   "file": "FGMS-Registrar-Setup-1.5.0.zip",
-   "size": 30882710,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.5.0/FGMS-Registrar-Setup-1.5.0.zip",
+   "version": "1.6.0",
+   "program_version": "1.6.0",
+   "tag": "v1.6.0",
+   "file": "FGMS-Registrar-Setup-1.6.0.zip",
+   "size": 31147106,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.6.0/FGMS-Registrar-Setup-1.6.0.zip",
    "date": "2026-12-03",
-   "whats_new": "Google Drive sync works like the Beacon apps: changes from every computer are combined record by record, while the app stays open. The registrar can be used on several computers at the same time.\nCheck changes (Settings › This computer): see every difference between this computer and Google Drive, and choose Use Google Drive's, Use this computer's or Decide later for each item.\nAn O.R. number or student number used on two computers keeps both records; the other one gets \"-2\" and is listed to fix.\nCredit (money paid ahead) now pays the student's unpaid charges by itself, also when the charge was made on another computer.\nFirst-time setup: a Back button on every step, and a start page to use the records from Google Drive on a new computer.\nThe dashboard says when Google Drive needs you (something to check, or no sync for two days).\nFixed: a damaged picture no longer stops a page or the portal sync; a student paid in small amounts no longer shows a few centavos owing; saving to Google Drive on Windows waits when Drive is busy with the file."
+   "whats_new": "Restore a backup (Settings › This computer): go back to the records of an earlier day, from Google Drive's daily backups or a backup file. You see what the backup holds before anything changes, and the records as they are now are kept first.\nOne search box at the top of the menu: a student's name, student number (old numbers too), an O.R. number or a class. Press / to start typing.\nA Google Drive light in the menu: green when the records are synced, orange when something needs a look. Click it to open Settings › This computer.\nThe notes from the Google Drive sync are links: open the student or receipt they are about. A receipt that got \"-2\" opens **Change the O.R. number** (new on every receipt; the change is written in the activity log).\nOne computer checks the online portal (Settings › This computer shows which, and **Check it from this computer instead** changes it). If that computer is not used for a week, another one takes over by itself.\nThe director's view online: the director can see the registrar's pages from any laptop or phone, with just a sign-in, read-only. Same menu and pages as in the app: dashboard, students, statements, classes, receipts, reports and grades.\nSettings › Users: **Make portal sign-in** under the director's account, then **Copy invitation**. The director can choose their own password.\nThe director's pages are updated at each sync when the records change (at most every 10 minutes; Sync now at once).\nAfter installing this version, run the portal's deploy script again (PORTAL_SETUP.md, step 2) to put the director's view online.\nFixed: the dashboard's recent receipts named a student twice (with a stray comma) when one receipt paid several of their charges; a director printing portal slips no longer sees the PINs."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-03T16:20:06Z",
-   "sha256": "8bd7a5d3689a52774ce54bfb9baf4430b8b77c273d6e36f4ebe45d9b0a35f54b",
-   "size": 3445829,
-   "version": "1.5.0"
+   "made": "2026-12-03T16:56:14Z",
+   "sha256": "adc4d931ec28b44c987718d1c13d06dcb9a8f23038a00b02d2ca4c1060a4a7c0",
+   "size": 3789741,
+   "version": "1.6.0"
   }
  }
 }
