@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-03T11:14:52Z",
+ "updated": "2026-12-03T16:22:12Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.4.0",
-   "program_version": "1.4.0",
-   "tag": "v1.4.0",
-   "file": "FGMS-Registrar-Setup-1.4.0.zip",
-   "size": 30668856,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.4.0/FGMS-Registrar-Setup-1.4.0.zip",
+   "version": "1.5.0",
+   "program_version": "1.5.0",
+   "tag": "v1.5.0",
+   "file": "FGMS-Registrar-Setup-1.5.0.zip",
+   "size": 30882710,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.5.0/FGMS-Registrar-Setup-1.5.0.zip",
    "date": "2026-12-03",
-   "whats_new": "Help in the menu: Check for updates, and Update now installs the new version by itself (the app saves to Google Drive, closes, installs and opens again).\nA little after the app opens, it looks for a new version; a bar at the top of the pages offers Update now or Later.\nThe User Guide: a PDF with pictures of every page and the steps. Help › Open the User Guide. It is also on the download page."
+   "whats_new": "Google Drive sync works like the Beacon apps: changes from every computer are combined record by record, while the app stays open. The registrar can be used on several computers at the same time.\nCheck changes (Settings › This computer): see every difference between this computer and Google Drive, and choose Use Google Drive's, Use this computer's or Decide later for each item.\nAn O.R. number or student number used on two computers keeps both records; the other one gets \"-2\" and is listed to fix.\nCredit (money paid ahead) now pays the student's unpaid charges by itself, also when the charge was made on another computer.\nFirst-time setup: a Back button on every step, and a start page to use the records from Google Drive on a new computer.\nThe dashboard says when Google Drive needs you (something to check, or no sync for two days).\nFixed: a damaged picture no longer stops a page or the portal sync; a student paid in small amounts no longer shows a few centavos owing; saving to Google Drive on Windows waits when Drive is busy with the file."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-03T11:12:59Z",
-   "sha256": "cb7c04636f17cad736e0494227eb4af8c0ba5e83af27eee4f90aa24a68bb3a99",
-   "size": 3236864,
-   "version": "1.4.0"
+   "made": "2026-12-03T16:20:06Z",
+   "sha256": "8bd7a5d3689a52774ce54bfb9baf4430b8b77c273d6e36f4ebe45d9b0a35f54b",
+   "size": 3445829,
+   "version": "1.5.0"
   }
  }
 }
