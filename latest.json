@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T08:38:19Z",
+ "updated": "2026-12-04T10:51:16Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.9.2",
-   "program_version": "1.9.2",
-   "tag": "v1.9.2",
-   "file": "FGMS-Registrar-Setup-1.9.2.zip",
-   "size": 31480852,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.2/FGMS-Registrar-Setup-1.9.2.zip",
+   "version": "1.9.3",
+   "program_version": "1.9.3",
+   "tag": "v1.9.3",
+   "file": "FGMS-Registrar-Setup-1.9.3.zip",
+   "size": 31475489,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.3/FGMS-Registrar-Setup-1.9.3.zip",
    "date": "2026-12-04",
-   "whats_new": "Fixed: Update now stopped with \"CERTIFICATE_VERIFY_FAILED\" on some Windows computers. The app now checks the download site the way Windows and the web browser do, and has its own list of certificates as a second check. The portal uses the same checks.\nWhen an update cannot be downloaded, the Help page says why in plain words and links to the download page, to get the setup in the web browser instead.\nTo get this version on a computer where Update now stopped, download the setup once from the download page in the web browser. After that, Update now works."
+   "whats_new": "The app stays quick on the computer that checks the portal. Making the director's online pages takes the computer a while (a minute or more on a laptop), and the registrar's pages were slow meanwhile. Now they are made by themselves at most every 30 minutes, only when nobody has clicked in the app for a minute and a half (or once they are 2 hours old), and they slow down while you click. Portal › Sync now still makes them at once.\nClosing the app stops the director's pages at once, so it closes quickly.\nFixed: when the app window was slow to appear (for example right after installing), the app could stay running without a window, using the computer's processor, until the computer was restarted. Now it waits up to 2 minutes for the window and otherwise closes.\nOpening the app while another copy is still running (still closing, or stuck while opening) now offers to close that copy, so two copies never work on the records at the same time."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-04T08:35:18Z",
-   "sha256": "1be5a253afdde97144b4acc28e45c32ff755a7f7303d0fa8d6cbe1f98887b2be",
-   "size": 4016997,
-   "version": "1.9.2"
+   "made": "2026-12-04T10:48:45Z",
+   "sha256": "e532047bc0dcacab9e096ee3e0596d9e44779ef06001b4b151f65fb415fd0c6b",
+   "size": 4017328,
+   "version": "1.9.3"
   }
  }
 }
