@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T04:01:30Z",
+ "updated": "2026-12-04T04:34:36Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.7.0",
-   "program_version": "1.7.0",
-   "tag": "v1.7.0",
-   "file": "FGMS-Registrar-Setup-1.7.0.zip",
-   "size": 31301825,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.7.0/FGMS-Registrar-Setup-1.7.0.zip",
+   "version": "1.8.0",
+   "program_version": "1.8.0",
+   "tag": "v1.8.0",
+   "file": "FGMS-Registrar-Setup-1.8.0.zip",
+   "size": 31321304,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.8.0/FGMS-Registrar-Setup-1.8.0.zip",
    "date": "2026-12-04",
-   "whats_new": "Prices per subject (Settings › Fees): every subject has its own price for the book, tuition and the other fees, filled in from the fee list. Change a subject whose book costs differently (550 or 650, or when prices change); new classes of that subject use it. Also on each subject's page (Prices for this subject).\nA Support account, next to the registrar and the director: for the person who looks after the app for the school, with the registrar's access and an account of their own. Make it in Settings › Users (role Support), or at setup.\nFixed: setting up a new computer from Google Drive stopped with \"NOT NULL constraint failed: portal_portalsettings.last_message\".\nGoogle Drive's records saved by a computer not updated yet are brought up to this version before they are combined, so the computers can be updated on different days."
+   "whats_new": "Keep me signed in: tick it on the sign-in page, and the app opens straight to the registrar every time, without asking, until you click Sign out. Your password is not saved. A new password from Settings › Users, or deleting the account, ends it. In a web browser on another computer, it keeps you signed in for 30 days.\nDelete an account (Settings › Users › Delete), for example a registrar who left the school. The page shows what the account did first. A deleted account can no longer sign in and its username is free for a new account; its name stays on the receipts and other records it made. The only registrar account cannot be deleted: make the new registrar's account first."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-04T03:59:27Z",
-   "sha256": "b0358b2387c8353201af9902d9b23f7c1d4335249df5f0d2610516311bfc30c6",
-   "size": 4001724,
-   "version": "1.7.0"
+   "made": "2026-12-04T04:32:44Z",
+   "sha256": "eb3999450e172341c5951649c35984119024b6130cd161a9096e9ac22c4d0462",
+   "size": 4012765,
+   "version": "1.8.0"
   }
  }
 }
