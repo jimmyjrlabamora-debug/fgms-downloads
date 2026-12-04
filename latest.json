@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T05:26:15Z",
+ "updated": "2026-12-04T07:01:59Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.9.0",
-   "program_version": "1.9.0",
-   "tag": "v1.9.0",
-   "file": "FGMS-Registrar-Setup-1.9.0.zip",
-   "size": 31320375,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.0/FGMS-Registrar-Setup-1.9.0.zip",
+   "version": "1.9.1",
+   "program_version": "1.9.1",
+   "tag": "v1.9.1",
+   "file": "FGMS-Registrar-Setup-1.9.1.zip",
+   "size": 31337233,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.1/FGMS-Registrar-Setup-1.9.1.zip",
    "date": "2026-12-04",
-   "whats_new": "The director can now do everything the registrar does: students, classes, enrollment, grades, fees, settings and accounts. Only the cashier's work stays with the registrar: the director sees receipts, payments and charges but cannot receive payments, void receipts, add or cancel charges or change the payment accounts.\nThe registrar's and support's accounts are changed only by the registrar or support.\nThe online portal and the director's pages online are checked by one computer. When the app closes on that computer, a computer that has the app open now takes over within 5 minutes (before, it waited a week). So the director's pages go online even when the computer that checked the portal is closed."
+   "whats_new": "Fixed: a teacher's portal sign-in made on one computer could be removed from the portal by the other computer's sync before Google Drive brought it there (\"Your sign-in is not on the portal yet\"). The other computer now leaves new sign-ins alone, and a sign-in that is missing online is put back at the next check.\nA class taken from a teacher, moved to another teacher or deleted leaves the teacher's portal at once.\nPortal › Sync now answers at once: the director's pages are updated in the background (a minute or two with many students), so the buttons keep working meanwhile.\nThe app always closes when you close its window (before, on Windows it could keep running without a window, and opening it again said \"already open\"). If a copy is still running, the app now offers to close it and open.\nThe pages no longer wait on the Google Drive light while a sync is busy.\nWhen the pages are slow, the app writes what it was doing to launcher.log, so the cause can be found."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-04T05:23:56Z",
-   "sha256": "da4401cbc6ca09a4b2cf6d4a1ff7e73697314e120d292498b228d52452ccb7d4",
-   "size": 4016524,
-   "version": "1.9.0"
+   "made": "2026-12-04T06:59:36Z",
+   "sha256": "8a51f8b9b2925f0ad05b5332ce55b0749ee3f4d34038d5d40d22b07a5ea7b4d6",
+   "size": 4017255,
+   "version": "1.9.1"
   }
  }
 }
