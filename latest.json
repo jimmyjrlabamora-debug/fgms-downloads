@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T07:01:59Z",
+ "updated": "2026-12-04T08:38:19Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.9.1",
-   "program_version": "1.9.1",
-   "tag": "v1.9.1",
-   "file": "FGMS-Registrar-Setup-1.9.1.zip",
-   "size": 31337233,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.1/FGMS-Registrar-Setup-1.9.1.zip",
+   "version": "1.9.2",
+   "program_version": "1.9.2",
+   "tag": "v1.9.2",
+   "file": "FGMS-Registrar-Setup-1.9.2.zip",
+   "size": 31480852,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.2/FGMS-Registrar-Setup-1.9.2.zip",
    "date": "2026-12-04",
-   "whats_new": "Fixed: a teacher's portal sign-in made on one computer could be removed from the portal by the other computer's sync before Google Drive brought it there (\"Your sign-in is not on the portal yet\"). The other computer now leaves new sign-ins alone, and a sign-in that is missing online is put back at the next check.\nA class taken from a teacher, moved to another teacher or deleted leaves the teacher's portal at once.\nPortal › Sync now answers at once: the director's pages are updated in the background (a minute or two with many students), so the buttons keep working meanwhile.\nThe app always closes when you close its window (before, on Windows it could keep running without a window, and opening it again said \"already open\"). If a copy is still running, the app now offers to close it and open.\nThe pages no longer wait on the Google Drive light while a sync is busy.\nWhen the pages are slow, the app writes what it was doing to launcher.log, so the cause can be found."
+   "whats_new": "Fixed: Update now stopped with \"CERTIFICATE_VERIFY_FAILED\" on some Windows computers. The app now checks the download site the way Windows and the web browser do, and has its own list of certificates as a second check. The portal uses the same checks.\nWhen an update cannot be downloaded, the Help page says why in plain words and links to the download page, to get the setup in the web browser instead.\nTo get this version on a computer where Update now stopped, download the setup once from the download page in the web browser. After that, Update now works."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-04T06:59:36Z",
-   "sha256": "8a51f8b9b2925f0ad05b5332ce55b0749ee3f4d34038d5d40d22b07a5ea7b4d6",
-   "size": 4017255,
-   "version": "1.9.1"
+   "made": "2026-12-04T08:35:18Z",
+   "sha256": "1be5a253afdde97144b4acc28e45c32ff755a7f7303d0fa8d6cbe1f98887b2be",
+   "size": 4016997,
+   "version": "1.9.2"
   }
  }
 }
