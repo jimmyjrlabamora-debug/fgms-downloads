@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-03T16:58:40Z",
+ "updated": "2026-12-04T04:01:30Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.6.0",
-   "program_version": "1.6.0",
-   "tag": "v1.6.0",
-   "file": "FGMS-Registrar-Setup-1.6.0.zip",
-   "size": 31147106,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.6.0/FGMS-Registrar-Setup-1.6.0.zip",
-   "date": "2026-12-03",
-   "whats_new": "Restore a backup (Settings › This computer): go back to the records of an earlier day, from Google Drive's daily backups or a backup file. You see what the backup holds before anything changes, and the records as they are now are kept first.\nOne search box at the top of the menu: a student's name, student number (old numbers too), an O.R. number or a class. Press / to start typing.\nA Google Drive light in the menu: green when the records are synced, orange when something needs a look. Click it to open Settings › This computer.\nThe notes from the Google Drive sync are links: open the student or receipt they are about. A receipt that got \"-2\" opens **Change the O.R. number** (new on every receipt; the change is written in the activity log).\nOne computer checks the online portal (Settings › This computer shows which, and **Check it from this computer instead** changes it). If that computer is not used for a week, another one takes over by itself.\nThe director's view online: the director can see the registrar's pages from any laptop or phone, with just a sign-in, read-only. Same menu and pages as in the app: dashboard, students, statements, classes, receipts, reports and grades.\nSettings › Users: **Make portal sign-in** under the director's account, then **Copy invitation**. The director can choose their own password.\nThe director's pages are updated at each sync when the records change (at most every 10 minutes; Sync now at once).\nAfter installing this version, run the portal's deploy script again (PORTAL_SETUP.md, step 2) to put the director's view online.\nFixed: the dashboard's recent receipts named a student twice (with a stray comma) when one receipt paid several of their charges; a director printing portal slips no longer sees the PINs."
+   "version": "1.7.0",
+   "program_version": "1.7.0",
+   "tag": "v1.7.0",
+   "file": "FGMS-Registrar-Setup-1.7.0.zip",
+   "size": 31301825,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.7.0/FGMS-Registrar-Setup-1.7.0.zip",
+   "date": "2026-12-04",
+   "whats_new": "Prices per subject (Settings › Fees): every subject has its own price for the book, tuition and the other fees, filled in from the fee list. Change a subject whose book costs differently (550 or 650, or when prices change); new classes of that subject use it. Also on each subject's page (Prices for this subject).\nA Support account, next to the registrar and the director: for the person who looks after the app for the school, with the registrar's access and an account of their own. Make it in Settings › Users (role Support), or at setup.\nFixed: setting up a new computer from Google Drive stopped with \"NOT NULL constraint failed: portal_portalsettings.last_message\".\nGoogle Drive's records saved by a computer not updated yet are brought up to this version before they are combined, so the computers can be updated on different days."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-03T16:56:14Z",
-   "sha256": "adc4d931ec28b44c987718d1c13d06dcb9a8f23038a00b02d2ca4c1060a4a7c0",
-   "size": 3789741,
-   "version": "1.6.0"
+   "made": "2026-12-04T03:59:27Z",
+   "sha256": "b0358b2387c8353201af9902d9b23f7c1d4335249df5f0d2610516311bfc30c6",
+   "size": 4001724,
+   "version": "1.7.0"
   }
  }
 }
