@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T04:34:36Z",
+ "updated": "2026-12-04T05:26:15Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.8.0",
-   "program_version": "1.8.0",
-   "tag": "v1.8.0",
-   "file": "FGMS-Registrar-Setup-1.8.0.zip",
-   "size": 31321304,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.8.0/FGMS-Registrar-Setup-1.8.0.zip",
+   "version": "1.9.0",
+   "program_version": "1.9.0",
+   "tag": "v1.9.0",
+   "file": "FGMS-Registrar-Setup-1.9.0.zip",
+   "size": 31320375,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.0/FGMS-Registrar-Setup-1.9.0.zip",
    "date": "2026-12-04",
-   "whats_new": "Keep me signed in: tick it on the sign-in page, and the app opens straight to the registrar every time, without asking, until you click Sign out. Your password is not saved. A new password from Settings › Users, or deleting the account, ends it. In a web browser on another computer, it keeps you signed in for 30 days.\nDelete an account (Settings › Users › Delete), for example a registrar who left the school. The page shows what the account did first. A deleted account can no longer sign in and its username is free for a new account; its name stays on the receipts and other records it made. The only registrar account cannot be deleted: make the new registrar's account first."
+   "whats_new": "The director can now do everything the registrar does: students, classes, enrollment, grades, fees, settings and accounts. Only the cashier's work stays with the registrar: the director sees receipts, payments and charges but cannot receive payments, void receipts, add or cancel charges or change the payment accounts.\nThe registrar's and support's accounts are changed only by the registrar or support.\nThe online portal and the director's pages online are checked by one computer. When the app closes on that computer, a computer that has the app open now takes over within 5 minutes (before, it waited a week). So the director's pages go online even when the computer that checked the portal is closed."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-04T04:32:44Z",
-   "sha256": "eb3999450e172341c5951649c35984119024b6130cd161a9096e9ac22c4d0462",
-   "size": 4012765,
-   "version": "1.8.0"
+   "made": "2026-12-04T05:23:56Z",
+   "sha256": "da4401cbc6ca09a4b2cf6d4a1ff7e73697314e120d292498b228d52452ccb7d4",
+   "size": 4016524,
+   "version": "1.9.0"
   }
  }
 }
