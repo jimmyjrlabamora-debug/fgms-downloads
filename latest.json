@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T11:05:17Z",
+ "updated": "2026-12-10T07:52:21Z",
  "apps": [
   {
    "key": "fgms",
    "name": "FGMS Registrar",
-   "version": "1.9.4",
-   "program_version": "1.9.4",
-   "tag": "v1.9.4",
-   "file": "FGMS-Registrar-Setup-1.9.4.zip",
-   "size": 31483212,
-   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.4/FGMS-Registrar-Setup-1.9.4.zip",
-   "date": "2026-12-04",
-   "whats_new": "Fixed: Update now closed the app and opened the old version again without installing, when another copy of the app was still running without a window (it kept the program's files in use). The update now ends such a copy first."
+   "version": "1.9.5",
+   "program_version": "1.9.5",
+   "tag": "v1.9.5",
+   "file": "FGMS-Registrar-Setup-1.9.5.zip",
+   "size": 31737548,
+   "url": "https://github.com/jimmyjrlabamora-debug/fgms-downloads/releases/download/v1.9.5/FGMS-Registrar-Setup-1.9.5.zip",
+   "date": "2026-12-10",
+   "whats_new": "New: Cashier › Old payments. It lists the old students the old registry shows as paid, but whose payment has no receipt in the app (the import brought in only the payments that had a receipt line), so they still looked like they owed. The first time, open it and choose the registry workbook that was imported (Compare): nothing else changes. Then, for each student, check the paper records and click Record (the payment is filled in from the old registry) or Nothing to record. The dashboard says how many are left.\nNew: Record an old payment, on an old student's page under Payments, for a payment made before it could be recorded in the app. The O.R. number is optional (only if the paper receipt has one), nothing is printed, and it counts on the day it was paid. It shows as \"Old payment\" on the statement, the receipts and the reports, and a mistake is voided like any receipt.\nSafer: Settings › Import registry no longer imports the old registry again once the app is in use (portal sign-ins, students changed, payments recorded…). Importing again would have deleted the old students and everything linked to them. The page now lists what would be lost.\nUpdate every computer: this version adds to the records, so a computer not updated yet waits for its update before it syncs with Google Drive again (This computer says so).\nNot sure what a button does? Rest the mouse on it for a moment: a short note says what it does. The tabs and the menu items have notes too (with the keyboard, the Tab key shows them), and so do the director's online pages.\nFixed: Back up to a file… stopped with \"unable to open database file\" on a Mac when the backup was saved in Documents or on the Desktop. It now saves where you choose, and if a folder cannot be used it says so in plain words.\nFixed: Restore a backup › Choose a backup file… could not read a backup kept in Documents or on the Desktop of a Mac.\nFixed: classes brought in from the old records could not be edited (the page asked for a school year, then refused the subject). They can now be saved without a school year.\nFixed: saving a class whose teacher can no longer sign in took the teacher off the class. The teacher now stays.\nFixed: on a Windows computer, choosing a file that is not the registry workbook (Import registry) showed an error page. It now says the workbook could not be read.\nA portal address typed without https:// gets it (Portal › Setup).\nRight after an update, the pages show the new version's look at once.\nThe log no longer shows an error each time the app closes."
   }
  ],
  "guides": {
   "fgms": {
    "url": "https://jimmyjrlabamora-debug.github.io/fgms-downloads/FGMS-Registrar-User-Guide.pdf",
-   "made": "2026-12-04T11:03:07Z",
-   "sha256": "7cedc930160d3b627842322ab50406eadc17d3ac1f3c9d6d4346d5a529d156b0",
-   "size": 4016911,
-   "version": "1.9.4"
+   "made": "2026-12-10T07:49:54Z",
+   "sha256": "a4e5699f3c47c9002943f8ffc21294164d17cd6922db85e45597cb88a43028e2",
+   "size": 4323215,
+   "version": "1.9.5"
   }
  }
 }
